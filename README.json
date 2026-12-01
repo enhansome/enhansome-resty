@@ -21,7 +21,7 @@
                 "open_issues": 325,
                 "owner": "openresty",
                 "repo": "openresty",
-                "stars": 14184,
+                "stars": 14185,
                 "topics": []
               },
               "first_seen": "2026-08-28T23:00:30.579Z"
@@ -38,11 +38,11 @@
                 "id": 613829,
                 "language": "C",
                 "license": null,
-                "last_commit": "2026-11-29T15:19:44Z",
-                "open_issues": 394,
+                "last_commit": "2026-11-30T14:29:20Z",
+                "open_issues": 393,
                 "owner": "openresty",
                 "repo": "lua-nginx-module",
-                "stars": 11801,
+                "stars": 11802,
                 "topics": []
               },
               "first_seen": "2026-08-28T23:00:30.579Z"
@@ -84,7 +84,7 @@
                 "open_issues": 32,
                 "owner": "openresty",
                 "repo": "echo-nginx-module",
-                "stars": 1194,
+                "stars": 1193,
                 "topics": []
               },
               "first_seen": "2026-08-28T23:00:30.579Z"
@@ -147,7 +147,7 @@
                 "open_issues": 50,
                 "owner": "openresty",
                 "repo": "stream-lua-nginx-module",
-                "stars": 750,
+                "stars": 751,
                 "topics": []
               },
               "first_seen": "2026-08-28T23:00:30.579Z"
@@ -518,7 +518,7 @@
                 "open_issues": 69,
                 "owner": "weibocom",
                 "repo": "nginx-upsync-module",
-                "stars": 1843,
+                "stars": 1842,
                 "topics": []
               },
               "first_seen": "2026-08-28T23:00:30.579Z"
@@ -1563,7 +1563,7 @@
                 "open_issues": 3,
                 "owner": "iresty",
                 "repo": "Mio",
-                "stars": 284,
+                "stars": 283,
                 "topics": []
               },
               "first_seen": "2026-08-28T23:00:30.579Z"
@@ -2037,10 +2037,10 @@
                 "language": "Lua",
                 "license": "Apache-2.0",
                 "last_commit": "2026-11-23T09:13:42Z",
-                "open_issues": 239,
+                "open_issues": 238,
                 "owner": "Kong",
                 "repo": "kong",
-                "stars": 44431,
+                "stars": 44433,
                 "topics": [
                   "ai",
                   "ai-gateway",
@@ -2078,11 +2078,11 @@
                 "id": 180481986,
                 "language": "Lua",
                 "license": "Apache-2.0",
-                "last_commit": "2026-11-27T06:21:47Z",
-                "open_issues": 261,
+                "last_commit": "2026-11-30T12:54:19Z",
+                "open_issues": 267,
                 "owner": "apache",
                 "repo": "apisix",
-                "stars": 17388,
+                "stars": 17389,
                 "topics": [
                   "ai-gateway",
                   "api",
@@ -2172,7 +2172,7 @@
                 "language": "Lua",
                 "license": "Apache-2.0",
                 "last_commit": "2026-11-05T04:50:32Z",
-                "open_issues": 56,
+                "open_issues": 57,
                 "owner": "3scale",
                 "repo": "APIcast",
                 "stars": 323,
@@ -2338,7 +2338,7 @@
                 "open_issues": 16,
                 "owner": "bungle",
                 "repo": "lua-resty-template",
-                "stars": 924,
+                "stars": 923,
                 "topics": []
               },
               "first_seen": "2026-08-28T23:00:30.579Z"
@@ -2359,7 +2359,7 @@
                 "open_issues": 16,
                 "owner": "bungle",
                 "repo": "lua-resty-template",
-                "stars": 924,
+                "stars": 923,
                 "topics": []
               },
               "first_seen": "2026-08-28T23:00:30.579Z"
@@ -2551,7 +2551,7 @@
                 "open_issues": 71,
                 "owner": "zmartzone",
                 "repo": "lua-resty-openidc",
-                "stars": 1072,
+                "stars": 1071,
                 "topics": [
                   "jwt-bearer-tokens",
                   "lua",
@@ -2687,7 +2687,7 @@
                 "language": "Lua",
                 "license": "MIT",
                 "last_commit": "2026-01-21T20:45:31Z",
-                "open_issues": 125,
+                "open_issues": 139,
                 "owner": "auto-ssl",
                 "repo": "lua-resty-auto-ssl",
                 "stars": 1983,
@@ -2739,7 +2739,7 @@
                 "open_issues": 15,
                 "owner": "openresty",
                 "repo": "lua-resty-balancer",
-                "stars": 338,
+                "stars": 339,
                 "topics": []
               },
               "first_seen": "2026-08-28T23:00:30.579Z"
@@ -3221,7 +3221,7 @@
                 "open_issues": 38,
                 "owner": "openresty",
                 "repo": "lua-resty-limit-traffic",
-                "stars": 854,
+                "stars": 853,
                 "topics": []
               },
               "first_seen": "2026-08-28T23:00:30.579Z"
@@ -3263,7 +3263,7 @@
                 "open_issues": 15,
                 "owner": "openresty",
                 "repo": "lua-resty-balancer",
-                "stars": 338,
+                "stars": 339,
                 "topics": []
               },
               "first_seen": "2026-08-28T23:00:30.579Z"
@@ -3415,7 +3415,7 @@
                 "open_issues": 11,
                 "owner": "Kong",
                 "repo": "lua-resty-healthcheck",
-                "stars": 147,
+                "stars": 148,
                 "topics": []
               },
               "first_seen": "2026-08-28T23:00:30.579Z"
@@ -4103,7 +4103,7 @@
                 "open_issues": 9,
                 "owner": "ledgetech",
                 "repo": "lua-resty-redis-connector",
-                "stars": 244,
+                "stars": 245,
                 "topics": [
                   "lua",
                   "lua-resty-redis",
@@ -4153,7 +4153,7 @@
                 "open_issues": 21,
                 "owner": "api7",
                 "repo": "lua-resty-etcd",
-                "stars": 204,
+                "stars": 205,
                 "topics": []
               },
               "first_seen": "2026-08-28T23:00:30.579Z"
@@ -4898,7 +4898,7 @@
                 "open_issues": 67,
                 "owner": "lunarmodules",
                 "repo": "busted",
-                "stars": 1651,
+                "stars": 1650,
                 "topics": [
                   "lua",
                   "testing"
@@ -5841,7 +5841,7 @@
                 "open_issues": 1,
                 "owner": "Tieske",
                 "repo": "date",
-                "stars": 275,
+                "stars": 276,
                 "topics": [
                   "date",
                   "datetime",
@@ -6025,6 +6025,27 @@
             },
             {
               "node_type": "item",
+              "title": "jsonschema",
+              "description": "JSON schema validator",
+              "children": [],
+              "repo_info": {
+                "archived": false,
+                "description": "Pure Lua JSON schema validator for Lua/LuaJIT",
+                "homepage": "https://www.apiseven.com/",
+                "id": 217244910,
+                "language": "Lua",
+                "license": "Apache-2.0",
+                "last_commit": "2026-04-29T09:04:08Z",
+                "open_issues": 21,
+                "owner": "api7",
+                "repo": "jsonschema",
+                "stars": 138,
+                "topics": []
+              },
+              "first_seen": "2026-08-28T23:00:30.579Z"
+            },
+            {
+              "node_type": "item",
               "title": "lua-gumbo",
               "description": "Lua bindings for the Gumbo HTML5 parsing library, with a set of DOM APIs implemented in pure Lua",
               "children": [],
@@ -6049,27 +6070,6 @@
                   "parser",
                   "sanitize-html"
                 ]
-              },
-              "first_seen": "2026-08-28T23:00:30.579Z"
-            },
-            {
-              "node_type": "item",
-              "title": "jsonschema",
-              "description": "JSON schema validator",
-              "children": [],
-              "repo_info": {
-                "archived": false,
-                "description": "Pure Lua JSON schema validator for Lua/LuaJIT",
-                "homepage": "https://www.apiseven.com/",
-                "id": 217244910,
-                "language": "Lua",
-                "license": "Apache-2.0",
-                "last_commit": "2026-04-29T09:04:08Z",
-                "open_issues": 21,
-                "owner": "api7",
-                "repo": "jsonschema",
-                "stars": 137,
-                "topics": []
               },
               "first_seen": "2026-08-28T23:00:30.579Z"
             },
@@ -6723,7 +6723,7 @@
                 "open_issues": 8,
                 "owner": "thibaultcha",
                 "repo": "lua-resty-mlcache",
-                "stars": 421,
+                "stars": 422,
                 "topics": [
                   "lua-resty",
                   "luajit",
@@ -6893,7 +6893,7 @@
                 "open_issues": 21,
                 "owner": "cloudflare",
                 "repo": "raven-lua",
-                "stars": 122,
+                "stars": 123,
                 "topics": []
               },
               "first_seen": "2026-08-28T23:00:30.579Z"
@@ -7625,10 +7625,10 @@
             "language": null,
             "license": null,
             "last_commit": "2024-08-11T17:32:00Z",
-            "open_issues": 52,
+            "open_issues": 51,
             "owner": "LewisJEllis",
             "repo": "awesome-lua",
-            "stars": 4597,
+            "stars": 4598,
             "topics": []
           },
           "first_seen": "2026-08-28T23:00:30.579Z"
@@ -7674,7 +7674,7 @@
             "language": null,
             "license": "MIT",
             "last_commit": "2024-06-11T11:37:22Z",
-            "open_issues": 5,
+            "open_issues": 4,
             "owner": "forhappy",
             "repo": "awesome-lua",
             "stars": 418,
@@ -7687,7 +7687,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-29T21:15:46.174Z",
+    "last_updated": "2026-12-01T03:46:56.213Z",
     "original_repository_info": {
       "archived": false,
       "description": "A List of Quality OpenResty Libraries, and Resources.",
@@ -7699,7 +7699,7 @@
       "open_issues": 2,
       "owner": "bungle",
       "repo": "awesome-resty",
-      "stars": 2478,
+      "stars": 2479,
       "topics": []
     },
     "original_repository_sha": "650162c6fd12acc7dc624ef578fadbdb22b58593",
